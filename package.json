@@ -16,12 +16,17 @@
     "@ffmpeg/util": "^0.12.2",
     "@tanstack/react-virtual": "^3.13.24",
     "@webgpu/types": "^0.1.69",
+    "cmdk": "^1.1.1",
     "fflate": "^0.8.2",
     "lucide-react": "^1.14.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "react-markdown": "^10.1.0",
-    "remark-gfm": "^4.0.1"
+    "react-resizable-panels": "^4.11.1",
+    "react-virtuoso": "^4.18.7",
+    "remark-gfm": "^4.0.1",
+    "shiki": "^4.0.2",
+    "streamdown": "^2.5.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.14",
